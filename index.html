@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kuis IoT (Internet untuk Segala)</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: #f3f4f6;
+      margin: 0;
+      padding: 20px;
+      color: #111;
+    }
+    .container {
+      max-width: 850px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+    .logo {
+      display: block;
+      margin: 0 auto 10px auto;
+      width: 100px;
+      height: auto;
+    }
+    h1 {
+      text-align: center;
+      color: #1f2937;
+      margin-bottom: 10px;
+    }
+    .nama-box {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .nama-box input {
+      padding: 8px 12px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      width: 60%;
+    }
+    .question {
+      margin: 20px 0;
+      padding: 15px;
+      background: #f9fafb;
+      border-radius: 10px;
+      border: 1px solid #e5e7eb;
+    }
+    label {
+      display: block;
+      margin: 6px 0;
+      padding: 6px 10px;
+      border-radius: 8px;
+      transition: background 0.2s;
+      cursor: pointer;
+    }
+    label:hover {
+      background: #eef2ff;
+    }
+    input[type="radio"] {
+      margin-right: 8px;
+    }
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      display: block;
+      margin: 20px auto;
+      transition: 0.2s;
+    }
+    button:hover {
+      background: #1d4ed8;
+    }
+    #hasil {
+      text-align: center;
+      font-weight: bold;
+      font-size: 18px;
+      color: #111827;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <img src="poris.png" alt="Logo Sekolah" class="logo">
+  <h1>Kuis: Internet untuk Segala (IoT)</h1>
+
+  <div class="nama-box" id="namaBox">
+    <label for="nama"><strong>Nama Siswa:</strong></label><br>
+    <input type="text" id="nama" placeholder="Masukkan nama kamu...">
+  </div>
+
+  <form id="kuis">
+
+    <div class="question">
+      <p>1. Apa kepanjangan dari IoT?</p>
+      <label><input type="radio" name="q1" value="a"> a. Internet of Things</label>
+      <label><input type="radio" name="q1" value="b"> b. Internet on Time</label>
+      <label><input type="radio" name="q1" value="c"> c. Inside of Technology</label>
+      <label><input type="radio" name="q1" value="d"> d. International of Tools</label>
+    </div>
+
+    <div class="question">
+      <p>2. Fungsi utama dari Internet untuk Segala (IoT) adalah...</p>
+      <label><input type="radio" name="q2" value="a"> a. Menghubungkan komputer ke printer</label>
+      <label><input type="radio" name="q2" value="b"> b. Menghubungkan benda ke internet agar bekerja secara pintar</label>
+      <label><input type="radio" name="q2" value="c"> c. Membuat jaringan Wi-Fi</label>
+      <label><input type="radio" name="q2" value="d"> d. Menyimpan file</label>
+    </div>
+
+    <div class="question">
+      <p>3. Contoh penerapan IoT dalam kehidupan sehari-hari adalah...</p>
+      <label><input type="radio" name="q3" value="a"> a. Memasak dengan kompor biasa</label>
+      <label><input type="radio" name="q3" value="b"> b. Menyalakan lampu dengan saklar</label>
+      <label><input type="radio" name="q3" value="c"> c. Lampu otomatis menyala saat hari gelap</label>
+      <label><input type="radio" name="q3" value="d"> d. Membuka pintu dengan kunci biasa</label>
+    </div>
+
+    <div class="question">
+      <p>4. Wearable technology adalah...</p>
+      <label><input type="radio" name="q4" value="a"> a. Teknologi yang bisa dipakai di tubuh</label>
+      <label><input type="radio" name="q4" value="b"> b. Teknologi untuk rumah</label>
+      <label><input type="radio" name="q4" value="c"> c. Teknologi di mobil</label>
+      <label><input type="radio" name="q4" value="d"> d. Teknologi di pabrik</label>
+    </div>
+
+    <div class="question">
+      <p>5. Jam tangan pintar (smartwatch) termasuk contoh...</p>
+      <label><input type="radio" name="q5" value="a"> a. Sistem keamanan rumah</label>
+      <label><input type="radio" name="q5" value="b"> b. Wearable technology</label>
+      <label><input type="radio" name="q5" value="c"> c. Peralatan medis</label>
+      <label><input type="radio" name="q5" value="d"> d. Perangkat penyimpanan data</label>
+    </div>
+
+    <div class="question">
+      <p>6. Fungsi gelang pintar (smart band) adalah...</p>
+      <label><input type="radio" name="q6" value="a"> a. Mengatur volume suara</label>
+      <label><input type="radio" name="q6" value="b"> b. Mengambil gambar</label>
+      <label><input type="radio" name="q6" value="c"> c. Memantau waktu tidur dan olahraga</label>
+      <label><input type="radio" name="q6" value="d"> d. Mendeteksi kebakaran</label>
+    </div>
+
+    <div class="question">
+      <p>7. Kacamata pintar (smart glasses) dapat...</p>
+      <label><input type="radio" name="q7" value="a"> a. Merekam gambar</label>
+      <label><input type="radio" name="q7" value="b"> b. Menyimpan data dalam hard disk</label>
+      <label><input type="radio" name="q7" value="c"> c. Memutar badan</label>
+      <label><input type="radio" name="q7" value="d"> d. Menyalakan lampu</label>
+    </div>
+
+    <div class="question">
+      <p>8. Manfaat utama wearable technology adalah...</p>
+      <label><input type="radio" name="q8" value="a"> a. Mempermudah untuk melakukan aktifitas</label>
+      <label><input type="radio" name="q8" value="b"> b. Menyimpan dokumen</label>
+      <label><input type="radio" name="q8" value="c"> c. Menghemat listrik</label>
+      <label><input type="radio" name="q8" value="d"> d. Menambah kecepatan internet</label>
+    </div>
+
+    <div class="question">
+      <p>9. Perangkat rumah tangga pintar disebut juga...</p>
+      <label><input type="radio" name="q9" value="a"> a. Smart Tools</label>
+      <label><input type="radio" name="q9" value="b"> b. Smart Living</label>
+      <label><input type="radio" name="q9" value="c"> c. Smart Home Devices</label>
+      <label><input type="radio" name="q9" value="d"> d. Smart Connection</label>
+    </div>
+
+    <div class="question">
+      <p>10. Contoh perangkat rumah tangga pintar adalah...</p>
+      <label><input type="radio" name="q10" value="a"> a. Smart TV dan kulkas pintar</label>
+      <label><input type="radio" name="q10" value="b"> b. Keyboard dan mouse</label>
+      <label><input type="radio" name="q10" value="c"> c. Printer dan CPU</label>
+      <label><input type="radio" name="q10" value="d"> d. Kamera dan speaker</label>
+    </div>
+
+    <div class="question">
+      <p>11. Manfaat utama dari perangkat rumah tangga pintar adalah...</p>
+      <label><input type="radio" name="q11" value="a"> a. Membuat rumah lebih nyaman dan hemat energi</label>
+      <label><input type="radio" name="q11" value="b"> b. Menambah biaya listrik</label>
+      <label><input type="radio" name="q11" value="c"> c. Mengubah warna rumah</label>
+      <label><input type="radio" name="q11" value="d"> d. Mengurangi kecepatan internet</label>
+    </div>
+
+    <div class="question">
+      <p>12. Sistem keamanan rumah pintar digunakan untuk...</p>
+      <label><input type="radio" name="q12" value="a"> a. Menjaga rumah agar tetap aman</label>
+      <label><input type="radio" name="q12" value="b"> b. Mengatur suhu udara</label>
+      <label><input type="radio" name="q12" value="c"> c. Mengontrol musik di rumah</label>
+      <label><input type="radio" name="q12" value="d"> d. Mengganti lampu</label>
+    </div>
+
+    <div class="question">
+      <p>13. Contoh perangkat keamanan rumah pintar adalah...</p>
+      <label><input type="radio" name="q13" value="a"> a. Kamera CCTV dan alarm pintu</label>
+      <label><input type="radio" name="q13" value="b"> b. Jam dinding</label>
+      <label><input type="radio" name="q13" value="c"> c. Kompor gas</label>
+      <label><input type="radio" name="q13" value="d"> d. Kipas angin</label>
+    </div>
+
+    <div class="question">
+      <p>14. Fungsi bel pintar (smart doorbell) adalah...</p>
+      <label><input type="radio" name="q14" value="a"> a. Melihat dan berbicara dengan tamu lewat HP</label>
+      <label><input type="radio" name="q14" value="b"> b. Membuka pintu otomatis</label>
+      <label><input type="radio" name="q14" value="c"> c. Mengunci jendela</label>
+      <label><input type="radio" name="q14" value="d"> d. Menyala saat malam hari</label>
+    </div>
+
+    <div class="question">
+      <p>15. Mobil terhubung (connected car) dapat...</p>
+      <label><input type="radio" name="q15" value="a"> a. Memberi tahu posisi mobil lewat GPS</label>
+      <label><input type="radio" name="q15" value="b"> b. Menghidupkan mesin tanpa sopir</label>
+      <label><input type="radio" name="q15" value="c"> c. Mengeluarkan suara otomatis</label>
+      <label><input type="radio" name="q15" value="d"> d. Menyimpan lagu</label>
+    </div>
+
+    <div class="question">
+      <p>16. Manfaat utama mobil terhubung adalah...</p>
+      <label><input type="radio" name="q16" value="a"> a. Membuat perjalanan lebih aman dan efisien</label>
+      <label><input type="radio" name="q16" value="b"> b. Menghemat listrik rumah</label>
+      <label><input type="radio" name="q16" value="c"> c. Memutar musik otomatis</label>
+      <label><input type="radio" name="q16" value="d"> d. Mengubah warna mobil</label>
+    </div>
+
+    <div class="question">
+      <p>17. Peralatan medis terhubung berguna untuk...</p>
+      <label><input type="radio" name="q17" value="a"> a. Membantu dokter memantau pasien dari jarak jauh</label>
+      <label><input type="radio" name="q17" value="b"> b. Menyimpan obat</label>
+      <label><input type="radio" name="q17" value="c"> c. Mengatur suhu tubuh</label>
+      <label><input type="radio" name="q17" value="d"> d. Mengganti resep</label>
+    </div>
+
+    <div class="question">
+      <p>18. Contoh alat medis yang menggunakan IoT adalah...</p>
+      <label><input type="radio" name="q18" value="a"> a. Pengukur detak jantung yang kirim data ke dokter</label>
+      <label><input type="radio" name="q18" value="b"> b. Timbangan manual</label>
+      <label><input type="radio" name="q18" value="c"> c. Termometer biasa</label>
+      <label><input type="radio" name="q18" value="d"> d. Alat tulis dokter</label>
+    </div>
+
+    <div class="question">
+      <p>19. IoT banyak digunakan di bidang...</p>
+      <label><input type="radio" name="q19" value="a"> a. Rumah, kesehatan, dan transportasi</label>
+      <label><input type="radio" name="q19" value="b"> b. Olahraga dan musik</label>
+      <label><input type="radio" name="q19" value="c"> c. Hanya di sekolah</label>
+      <label><input type="radio" name="q19" value="d"> d. Perdagangan luar negeri</label>
+    </div>
+
+    <div class="question">
+      <p>20. Kesimpulan dari teknologi IoT adalah...</p>
+      <label><input type="radio" name="q20" value="a"> a. Membuat hidup lebih mudah, aman, dan efisien</label>
+      <label><input type="radio" name="q20" value="b"> b. Menyulitkan pekerjaan manusia</label>
+      <label><input type="radio" name="q20" value="c"> c. Mengganti semua tenaga manusia</label>
+      <label><input type="radio" name="q20" value="d"> d. Hanya untuk hiburan</label>
+    </div>
+
+    <button type="button" onclick="cekNilai()">Selesai</button>
+  </form>
+
+  <div id="hasil"></div>
+</div>
+
+<script>
+function cekNilai() {
+  const nama = document.getElementById("nama").value.trim();
+  if (!nama) {
+    alert("Silakan isi nama terlebih dahulu sebelum mengerjakan kuis.");
+    return;
+  }
+
+  const totalSoal = 20;
+  for (let i = 1; i <= totalSoal; i++) {
+    const jawaban = document.querySelector(`input[name='q${i}']:checked`);
+    if (!jawaban) {
+      alert(`Soal nomor ${i} belum dijawab!`);
+      return;
+    }
+  }
+
+  const kunci = {
+    q1:"a", q2:"b", q3:"c", q4:"a", q5:"b",
+    q6:"c", q7:"a", q8:"a", q9:"c", q10:"a",
+    q11:"a", q12:"a", q13:"a", q14:"a", q15:"a",
+    q16:"a", q17:"a", q18:"a", q19:"a", q20:"a"
+  };
+
+  let benar = 0;
+  for (let i = 1; i <= totalSoal; i++) {
+    const jawaban = document.querySelector(`input[name='q${i}']:checked`).value;
+    if (jawaban === kunci[`q${i}`]) benar++;
+  }
+
+  const nilai = Math.round((benar / totalSoal) * 100);
+
+  document.getElementById("kuis").style.display = "none";
+  document.getElementById("namaBox").style.display = "none";
+
+  document.getElementById("hasil").innerHTML = `
+    <p>Terima kasih, <strong>${nama}</strong>!</p>
+    <p>Kamu menjawab benar ${benar} dari ${totalSoal} soal.</p>
+    <p>Nilai kamu: <strong>${nilai}</strong></p>
+    <p>✅ Kuis selesai.</p>
+  `;
+}
+</script>
+
+</body>
+</html>
